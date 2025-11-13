@@ -46,11 +46,10 @@ Through personalized coaching, real human interaction, and lifestyle assessments
 
 ---
 
-## 📱 App Availability
+## 📱 Availability
 
-Happiem is available on both:
-- [App Store](#)
-- [Google Play](#)
+Happiem is available on:
+- [Link](https://frontfury.github.io/happiem-proj/)
 
 ---
 
